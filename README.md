@@ -16,7 +16,7 @@ AI-powered Photoshop script for context-aware image editing using Nano Banana an
 ## Platform Support
 
 - ✅ **macOS** - Full feature support
-- ✅ **Windows 10/11** - Compatible (Reference Image feature coming soon)
+- ✅ **Windows 10/11** - Full feature support
 
 ## Pricing
 
